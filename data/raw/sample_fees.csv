@@ -1,0 +1,10 @@
+fee_code,fee_name,amount,applies_to
+FEE-01,Cheque book issue,150 rupees,Current account
+FEE-02,Duplicate statement,100 rupees,All accounts
+FEE-03,Debit card replacement,250 rupees,Savings account
+FEE-04,Cheque return,500 rupees,All accounts
+FEE-05,Account closure,300 rupees,Current account
+FEE-06,Cash handling,2 rupees per 1000,Current account
+FEE-07,Stop payment,200 rupees,All accounts
+FEE-08,Signature verification,120 rupees,All accounts
+FEE-09,Standing instruction failure,250 rupees,Savings account

@@ -1,0 +1,6 @@
+[
+  {"branch_code": "BR-101", "city": "Chennai", "hours": {"weekdays": "10-4", "saturday": "10-1"}},
+  {"branch_code": "BR-102", "city": "Madurai", "hours": {"weekdays": "10-4", "saturday": "closed"}},
+  {"branch_code": "BR-103", "city": "Coimbatore", "hours": {"weekdays": "9-3", "saturday": "10-1"}},
+  {"branch_code": "BR-104", "city": "Salem", "services": ["locker", "forex"]}
+]
